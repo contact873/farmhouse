@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Valley Farm — Fresh from our fields to your table</title>
+  <meta name="description" content="Green Valley Farm grows fresh, seasonal vegetables and fruits. Order farm-fresh produce direct from the farm." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#home">
+        <span class="logo-mark">🌿</span>
+        <span>Green Valley Farm</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#products">Produce</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#contact" class="nav-cta">Order Now</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Toggle menu" id="menuToggle">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Farm-fresh · Locally grown · Seasonal</p>
+          <h1>Grown with care,<br/>delivered with love.</h1>
+          <p class="hero-sub">
+            Green Valley Farm sits on sun-kissed soil just outside Faisalabad,
+            Pakistan, where every vegetable and fruit is nurtured from seed to
+            harvest — no shortcuts, no chemicals, just honest food.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">Shop Produce</a>
+            <a class="btn btn-ghost" href="#about">Our Story</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>12+</strong><span>Acres cultivated</span></div>
+            <div><strong>30+</strong><span>Varieties grown</span></div>
+            <div><strong>100%</strong><span>Natural & organic</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-img"></div>
+            <p class="hero-card-caption">Harvested this morning, at Green Valley Farm.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-text">
+          <p class="eyebrow">Our Story</p>
+          <h2>A farm built on patience and respect for the land.</h2>
+          <p>
+            What began as a small family plot has grown into Green Valley Farm —
+            a thriving countryside haven where the soil is treated as a living
+            partner. Every row is planted by hand, tended daily, and harvested
+            at peak ripeness so the produce that reaches your kitchen is as
+            vibrant and nutritious as nature intended.
+          </p>
+          <p>
+            We believe good food shouldn't travel far. By growing locally and
+            selling direct, we cut the middlemen, reduce waste, and put fair
+            value back into the hands of the people who grow your food.
+          </p>
+          <ul class="pillars">
+            <li><span>🌱</span><strong>Organic practices</strong><small>No synthetic pesticides or fertilizers</small></li>
+            <li><span>☀️</span><strong>Sun-ripened</strong><small>Picked at peak flavor, not for shipping</small></li>
+            <li><span>🤝</span><strong>Direct to you</strong><small>Farm-to-table, no middlemen</small></li>
+            <li><span>♻️</span><strong>Sustainable</strong><small>Composting, crop rotation, water care</small></li>
+          </ul>
+        </div>
+        <div class="about-visual">
+          <div class="frame frame-1"></div>
+          <div class="frame frame-2"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Seasonal Produce</p>
+          <h2>What's growing now.</h2>
+          <p class="lead">Harvested fresh this week. Quantities limited — order early.</p>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- VISIT -->
+    <section id="visit" class="section">
+      <div class="container visit-grid">
+        <div>
+          <p class="eyebrow">Visit the Farm</p>
+          <h2>Come walk the fields.</h2>
+          <p class="lead">
+            We welcome visitors on weekends. Stroll the rows, meet the growers,
+            and pick your own produce straight from the plant.
+          </p>
+          <ul class="visit-list">
+            <li><strong>Hours:</strong> Sat–Sun, 8:00 AM – 4:00 PM</li>
+            <li><strong>Address:</strong> Green Valley Farm, outskirts of Faisalabad, Pakistan (full address on request)</li>
+            <li><strong>Tours:</strong> Guided farm tours by appointment</li>
+            <li><strong>Pick-your-own:</strong> Seasonal berries, tomatoes & herbs</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Book a visit</a>
+        </div>
+        <div class="map-card">
+          <div class="map-placeholder">
+            <span>📍</span>
+            <p>Green Valley Farm<br/>Faisalabad, Pakistan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Loved by our community</p>
+          <h2>What our customers say.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <blockquote class="testimonial">
+            <p>"The tomatoes taste like the ones my grandmother grew. I won't buy from anywhere else now."</p>
+            <cite>— Aisha K., regular customer</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>"Crisp greens, sweet strawberries, and the friendliest farmers. A weekend trip worth making."</p>
+            <cite>— Daniel R., weekend visitor</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>"Knowing exactly where my food comes from has changed how I cook and eat. Thank you, Green Valley."</p>
+            <cite>— Priya M., subscriber box</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / ORDER -->
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <p class="eyebrow">Get in touch</p>
+        <h2>Order fresh produce or book a visit.</h2>
+        <p class="lead">Send us a message and we'll get back within a day.</p>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <label><span>Name</span><input type="text" name="name" required /></label>
+            <label><span>Email or phone</span><input type="text" name="contact" required /></label>
+          </div>
+          <label><span>What would you like?</span>
+            <select name="interest">
+              <option>Weekly produce box</option>
+              <option>Specific items (list in message)</option>
+              <option>Farm visit / tour</option>
+              <option>Wholesale / restaurant supply</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label><span>Message</span><textarea name="message" rows="4" required></textarea></label>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">🌿 Green Valley Farm</p>
+        <p class="footer-tag">Grown with care. Delivered with love.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">Our Story</a>
+        <a href="#products">Produce</a>
+        <a href="#visit">Visit</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> Green Valley Farm. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
